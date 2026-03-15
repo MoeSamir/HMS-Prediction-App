@@ -1,0 +1,46 @@
+QWidget {
+    background-color: #0D1321;
+    color: white;
+    font-size: 14px;
+}
+
+QPushButton {
+    background-color: black;
+    color: white;
+    border: 1px solid #444;
+    font-weight: bold;
+}
+
+QPushButton:checked {
+    background-color: #3E5C76;
+    border: 2px solid #4fa3ff;
+}
+
+QLabel {
+    border: 2px dashed rgba(255,255,255,0.4);
+    color: rgba(255,255,255,0.6);
+}
+
+QTextEdit {
+    background-color: #1D2D44;
+    color: white;
+    border: 1px solid #333;
+    padding: 20px;
+}
+
+QPushButton#browseButton {
+    border: 2px solid #748CAB;
+    border-radius: 10px;
+    padding: 1px 16px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+QPushButton#browseButton:hover {
+    border-color: #748CAB;
+    background-color: #2a2a2a;
+}
+
+QPushButton#browseButton:pressed {
+    background-color: #444444;
+}
